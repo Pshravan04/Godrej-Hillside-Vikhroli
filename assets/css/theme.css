@@ -1,0 +1,9 @@
+.theme{
+    --Primary-color:#3777C5;
+    --Secondary-color: #B9105F;
+    --Tertiary-color: #68B636;
+    --button-color:#3777C5;
+    --button-hover-color: #B9105F;
+    --button-text-color: #fff;
+    --button-text-hover-color: #fff;
+}
