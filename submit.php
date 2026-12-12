@@ -94,7 +94,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         "email"        => $safe_email,
         "phone"        => "'" . $safe_phone,
         "source"       => $safe_source !== '' ? $safe_source : "Not Specified",
-        "project"      => "Godrej Hillside Vikhroli Website",
+        "project"      => "Godrej Hillside 20 Website",
         "time_to_call" => $safe_time,
         "message"      => $safe_message,
         "submitted_at" => date("Y-m-d H:i:s")
@@ -138,7 +138,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             $mail->addAddress('thegrowthmonks@gmail.com');
 
             $mail->isHTML(true);
-            $mail->Subject = 'New Lead - Godrej Hillside Vikhroli';
+            $mail->Subject = 'New Lead - Godrej Hillside 20';
             $mail->Body = "
                 <h2>New Lead Submission</h2>
                 <p><strong>Name:</strong> {$safe_name}</p>
@@ -146,7 +146,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <p><strong>Phone:</strong> {$safe_phone}</p>
                 <p><strong>Best Time To Call:</strong> {$safe_time}</p>
                 <p><strong>Message:</strong> {$safe_message}</p>
-                <p><strong>Source:</strong> Godrej Hillside Vikhroli Website ({$safe_source})</p>
+                <p><strong>Source:</strong> Godrej Hillside 20 Website ({$safe_source})</p>
             ";
 
             $mail->send();
@@ -162,7 +162,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     if (!$email_sent) {
         // Fallback to standard PHP mail()
         $to = "salesconnect.teambb@gmail.com, thegrowthmonks@gmail.com";
-        $subject = "New Lead - Godrej Hillside Vikhroli";
+        $subject = "New Lead - Godrej Hillside 20";
         $message = "
             <h2>New Lead Submission</h2>
             <p><strong>Name:</strong> {$safe_name}</p>
@@ -170,7 +170,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <p><strong>Phone:</strong> {$safe_phone}</p>
             <p><strong>Best Time To Call:</strong> {$safe_time}</p>
             <p><strong>Message:</strong> {$safe_message}</p>
-            <p><strong>Source:</strong> Godrej Hillside Vikhroli Website ({$safe_source})</p>
+            <p><strong>Source:</strong> Godrej Hillside 20 Website ({$safe_source})</p>
         ";
         $headers = "MIME-Version: 1.0\r\n";
         $headers .= "Content-type:text/html;charset=UTF-8\r\n";
